@@ -17,6 +17,7 @@ Software engineer from Ciudad Victoria, Mexico. I build full-stack and AI apps w
 
 | Project | What it is | Stack |
 |---|---|---|
+| [agua-victoria](https://github.com/PalomoAn/agua-victoria) ([live](https://palomoan.github.io/agua-victoria/)) | Tells people in Ciudad Victoria when their water is scheduled to come on, by colonia. Scrapes the city's rationing calendar every morning | Python, Playwright, D3, GitHub Actions |
 | [low-vram-llm-bench](https://github.com/PalomoAn/low-vram-llm-bench) | Benchmarks Ollama, Magnitude and llama.cpp on a 4 GB GPU: speed, stability, 16 sandboxed coding tasks, and a community leaderboard built by CI | Python, Vulkan, GitHub Actions |
 | [systemd-rewind](https://github.com/PalomoAn/systemd-rewind) | A Wrapped-style year in review for any systemd machine. Read-only, no root, redacts personal details | Python (stdlib) |
 | [elmyutant](https://github.com/PalomoAn/elmyutant) | My site as an "OS in the browser": illustration gallery, Letterboxd film shelf, blog | Next.js, Supabase |
@@ -24,9 +25,9 @@ Software engineer from Ciudad Victoria, Mexico. I build full-stack and AI apps w
 ## Stack
 
 - **Languages:** Python, JavaScript/TypeScript, SQL
-- **Web:** React, Next.js, Node.js, Express, Supabase (PostgreSQL)
+- **Web:** React, Next.js, Node.js, Express, Supabase (PostgreSQL), D3
 - **Data & ML:** pandas, scikit-learn, statsmodels
-- **Infra:** Linux (Fedora), Docker, GitHub Actions, Ollama, llama.cpp
+- **Infra:** Linux (Fedora), Docker, GitHub Actions, Ollama, llama.cpp, Playwright
 
 ## Elsewhere
 
