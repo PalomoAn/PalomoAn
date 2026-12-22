@@ -2,6 +2,8 @@
 
 Software engineer from Ciudad Victoria, Mexico. I build full-stack and AI apps with React, Node.js, Python and Supabase, and I run local LLMs on a 2018 laptop with a 4 GB GPU.
 
+💼 Available for freelance work: [see my projects](https://www.elmyutant.dev/work) or [email me](mailto:andrespalomor@outlook.com)
+
 🗣️ Español nativo · English C1
 
 ## Open source
